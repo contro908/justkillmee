@@ -1,0 +1,18 @@
+# ОС и проводник
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# редакторы
+.vscode/
+.idea/
+*.swp
+*~
+
+# логи и секреты
+*.log
+.env
+
+# зависимости и сборка
+node_modules/
+dist/
