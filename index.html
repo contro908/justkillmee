@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио: сайты, Telegram-боты и автоматизация для небольшого бизнеса.">
+  <title>Артём — сайты, боты, автоматизация</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;600&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#top">justkillmee</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#works">Работы</a>
+      <a href="#services">Услуги</a>
+      <a href="#about">Обо мне</a>
+      <a class="nav-cta" href="#contact">Написать</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Сайты, боты и автоматизация для небольшого бизнеса.</h1>
+        <p class="hero-sub">Меня зовут Артём. Собираю то, что реально экономит время: страницы вместо переписок, ботов вместо «запишите меня на четверг», скрипты вместо ручных таблиц.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Написать в Telegram</a>
+          <a class="btn btn-link" href="#works">Посмотреть работы</a>
+        </div>
+      </div>
+
+      <div class="hero-demo">
+        <div class="chat" id="chat" aria-label="Демо Telegram-бота">
+          <div class="chat-head">
+            <span class="chat-avatar" aria-hidden="true">Н</span>
+            <div class="chat-title">
+              <strong>Нож — запись</strong>
+              <span>бот, онлайн</span>
+            </div>
+          </div>
+          <div class="chat-log" id="chat-log" aria-live="polite"></div>
+          <div class="chat-keys" id="chat-keys"></div>
+        </div>
+        <p class="demo-note">Это рабочее демо бота для барбершопа. Потыкайте кнопки.</p>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <h2>Что уже работает</h2>
+
+      <article class="work">
+        <aside class="work-facts">
+          <dl>
+            <dt>Клиент</dt>
+            <dd>Барбершоп «Нож», Санкт-Петербург</dd>
+            <dt>Задача</dt>
+            <dd>Разгрузить администратора от записи в переписке</dd>
+            <dt>Стек</dt>
+            <dd>Python, aiogram, SQLite</dd>
+            <dt>Результат</dt>
+            <dd>Шесть из десяти записей клиенты оформляют сами, без администратора</dd>
+          </dl>
+        </aside>
+        <div class="work-main">
+          <h3>Бот записи для барбершопа</h3>
+          <p>Администратор раньше тратил на переписку около двух часов в день. Теперь клиент сам выбирает мастера, услугу и время, получает напоминание за два часа до визита, а админ — короткое уведомление в отдельном чате.</p>
+          <figure class="mock mock-bot" aria-hidden="true">
+            <div class="mock-bubble mock-left">Кирилл свободен<br>в четверг. Когда удобно?</div>
+            <div class="mock-keys">
+              <span>чт, 14:00</span>
+              <span class="mock-key-active">чт, 16:30</span>
+              <span>чт, 19:00</span>
+            </div>
+            <div class="mock-bubble mock-right">Чт, 16:30</div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="work">
+        <aside class="work-facts">
+          <dl>
+            <dt>Клиент</dt>
+            <dd>Пекарня «Тесто», Казань</dd>
+            <dt>Задача</dt>
+            <dd>Показать меню и принимать предзаказы без звонков</dd>
+            <dt>Стек</dt>
+            <dd>HTML, CSS, JavaScript, Telegram Bot API</dd>
+            <dt>Результат</dt>
+            <dd>Предзаказ собирается в три шага и приходит владельцу в Telegram</dd>
+          </dl>
+        </aside>
+        <div class="work-main">
+          <h3>Сайт с предзаказом для пекарни</h3>
+          <p>Одностраничник с меню, ценами и корзиной. Клиент отмечает позиции, оставляет имя и телефон — заявка мгновенно падает в Telegram-бот пекарни. Адаптив проверен на телефонах, страница весит меньше 200 КБ.</p>
+          <figure class="mock mock-site" aria-hidden="true">
+            <div class="mock-window">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-site-body">
+                <div class="mock-hero-line"></div>
+                <div class="mock-hero-line short"></div>
+                <div class="mock-grid">
+                  <div></div><div></div><div></div><div></div>
+                </div>
+                <div class="mock-cart">Корзина — 3 позиции</div>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="work">
+        <aside class="work-facts">
+          <dl>
+            <dt>Клиент</dt>
+            <dd>Цветочная лавка «Прайс», Екатеринбург</dd>
+            <dt>Задача</dt>
+            <dd>Считать заказы и остатки без вечерней ручной сверки</dd>
+            <dt>Стек</dt>
+            <dd>Python, pandas, openpyxl</dd>
+            <dt>Результат</dt>
+            <dd>Месячная сводка собирается за две минуты вместо вечера</dd>
+          </dl>
+        </aside>
+        <div class="work-main">
+          <h3>Автоматизация сводки заказов</h3>
+          <p>Скрипт читает выгрузку заказов из таблицы, убирает дубли, сводит позиции и остатки, считает выручку по дням и сохраняет готовый файл Excel. Всё работает локально на компьютере владельца, данные никуда не уходят.</p>
+          <figure class="mock mock-table" aria-hidden="true">
+            <div class="mock-sheet">
+              <div class="mock-row mock-row-head"><span>Позиция</span><span>Кол-во</span><span>Сумма</span></div>
+              <div class="mock-row"><span>Пионы, 51 шт</span><span>3</span><span>12 400 ₽</span></div>
+              <div class="mock-row"><span>Розы, Эквадор</span><span>12</span><span>8 900 ₽</span></div>
+              <div class="mock-row"><span>Тюльпаны, микс</span><span>7</span><span>5 300 ₽</span></div>
+              <div class="mock-row mock-row-total"><span>Итого за месяц</span><span></span><span>146 200 ₽</span></div>
+            </div>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Чем могу помочь</h2>
+      <ul class="services-list">
+        <li>
+          <div>
+            <h3>Сайт-визитка или лендинг</h3>
+            <p>Одна-две страницы, адаптив, форма заявки. Выкладываю на ваш домен.</p>
+          </div>
+          <span class="price">от 3 000 ₽</span>
+        </li>
+        <li>
+          <div>
+            <h3>Telegram-бот</h3>
+            <p>Запись, заявки, напоминания, уведомления администратору. На Python.</p>
+          </div>
+          <span class="price">от 4 000 ₽</span>
+        </li>
+        <li>
+          <div>
+            <h3>Автоматизация рутины</h3>
+            <p>Обработка таблиц, отчёты, сводки, мелкие скрипты под ваши данные.</p>
+          </div>
+          <span class="price">от 2 000 ₽</span>
+        </li>
+        <li>
+          <div>
+            <h3>Правки и доработки</h3>
+            <p>Поправить вёрстку, прикрутить форму, ускорить страницу, починить кнопку.</p>
+          </div>
+          <span class="price">от 500 ₽</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="about">
+      <h2>Обо мне</h2>
+      <div class="about-grid">
+        <p class="about-lead">Мне 15 лет, программирую три года. Начинал с игр, сейчас делаю сайты и ботов для небольших проектов знакомых и местного бизнеса.</p>
+        <div class="about-side">
+          <p>Работаю сам, без студии и посредников. Перед стартом задаю вопросы и пишу короткое ТЗ, после сдачи две недели бесплатно правлю то, что сломалось по моей вине.</p>
+          <p>Если задача мне не по силам, скажу об этом сразу и не буду тянуть время.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-cta" id="contact">
+      <div class="contact-inner">
+        <h2>Есть задача?</h2>
+        <p>Напишите в Telegram: коротко опишите, что нужно, и я скажу, сколько это займёт и сколько будет стоить.</p>
+        <a class="btn btn-light" href="https://t.me/justkillmee" target="_blank" rel="noopener">Написать @justkillmee</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 justkillmee</span>
+    <a href="https://github.com/contro908/justkillmee" target="_blank" rel="noopener">Исходник этого сайта на GitHub</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
